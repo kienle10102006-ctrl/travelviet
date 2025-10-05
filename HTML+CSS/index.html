@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TravelViet - Khám phá Việt Nam</title>
+    <style>
+      /* =================== RESET + FONT =================== */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", sans-serif;
+      }
+
+      body {
+        background: #fdfdfd;
+        color: #333;
+      }
+
+      /* =================== HEADER =================== */
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 60px;
+        background: #008cba;
+        color: white;
+      }
+
+      header h1 {
+        font-size: 1.8em;
+      }
+
+      nav ul {
+        list-style: none;
+        display: flex;
+        gap: 20px;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.3s;
+      }
+
+      nav a:hover {
+        text-decoration: underline;
+        color: #ffeb3b;
+      }
+
+      /* =================== HERO SECTION =================== */
+      .hero {
+        text-align: center;
+        background: url("https://ik.imagekit.io/tvlk/blog/2024/07/canh-dep-viet-nam-7.jpg?tr=q-70,c-at_max,w-1200,h-600,dpr-2")
+          no-repeat center center/cover;
+        color: white;
+        padding: 150px 20px;
+        position: relative;
+        background-attachment: fixed;
+        animation: zoomIn 20s ease-in-out infinite alternate;
+      }
+
+      /* Overlay giúp chữ nổi bật */
+      .hero::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.45);
+        z-index: 0;
+      }
+
+      .hero h2,
+      .hero p,
+      .hero .btn {
+        position: relative;
+        z-index: 1;
+      }
+
+      .hero h2 {
+        font-size: 3em;
+        font-weight: bold;
+        animation: fadeInDown 1s ease forwards;
+      }
+
+      .hero p {
+        margin: 20px 0;
+        font-size: 1.3em;
+        animation: fadeInUp 1.2s ease forwards;
+      }
+
+      .btn {
+        background: #ff9800;
+        color: white;
+        padding: 14px 30px;
+        border-radius: 30px;
+        text-decoration: none;
+        font-weight: bold;
+        display: inline-block;
+        transition: background 0.3s, transform 0.3s;
+      }
+
+      .btn:hover {
+        background: #e68a00;
+        transform: scale(1.05);
+      }
+
+      /* =================== DESTINATIONS =================== */
+      .destinations {
+        padding: 60px 20px;
+        text-align: center;
+      }
+
+      .destinations h2 {
+        margin-bottom: 30px;
+        font-size: 2.2em;
+        color: #008cba;
+      }
+
+      .grid {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+
+      .card {
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        width: 300px;
+        transition: transform 0.3s, box-shadow 0.3s;
+      }
+
+      .card img {
+        border-radius: 10px 10px 0 0;
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+      }
+
+      .card h3 {
+        padding: 15px;
+      }
+
+      .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+      }
+
+      /* =================== FOOTER =================== */
+      footer {
+        text-align: center;
+        background: #333;
+        color: white;
+        padding: 20px;
+        margin-top: 60px;
+        font-size: 0.95em;
+      }
+
+      /* =================== ANIMATIONS =================== */
+      @keyframes fadeInDown {
+        from {
+          opacity: 0;
+          transform: translateY(-30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes zoomIn {
+        from {
+          background-size: 100%;
+        }
+        to {
+          background-size: 110%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>TravelViet</h1>
+      <nav>
+        <ul>
+          <li><a href="#">Trang chủ</a></li>
+          <li><a href="#">Điểm đến</a></li>
+          <li><a href="#">Dịch vụ</a></li>
+          <li><a href="#">Liên hệ</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h2>Khám phá vẻ đẹp Việt Nam</h2>
+      <p>Du lịch - Trải nghiệm - Kết nối</p>
+      <a href="#" class="btn">Bắt đầu hành trình</a>
+    </section>
+
+    <section class="destinations">
+      <h2>Điểm đến nổi bật</h2>
+      <div class="grid">
+        <div class="card">
+          <img
+            src="https://indotel.com.vn/wp-content/uploads/2022/07/hinh-anh-du-lich-ha-long.jpg"
+            alt="Hạ Long"
+          />
+          <h3>Vịnh Hạ Long</h3>
+        </div>
+        <div class="card">
+          <img
+            src="https://vietluxtour.com/Upload/images/2024/khamphatrongnuoc/%C4%91%E1%BB%8Ba%20%C4%91i%E1%BB%83m%20du%20l%E1%BB%8Bch%20%C4%91%C3%A0%20n%E1%BA%B5ng/dia-diem-du-lich-da-nang-main-min.jpg"
+            alt="Đà Nẵng"
+          />
+          <h3>Đà Nẵng</h3>
+        </div>
+        <div class="card">
+          <img
+            src="https://booking.muongthanh.com/upload_images/images/H%60/sa-pa-thi-tran-trong-suong.jpg"
+            alt="Sa Pa"
+          />
+          <h3>Sa Pa</h3>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 TravelViet | Thiết kế bởi Kiên Lê</p>
+    </footer>
+  </body>
+</html>
